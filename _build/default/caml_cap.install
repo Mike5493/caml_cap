@@ -1,0 +1,8 @@
+lib: [
+  "_build/install/default/lib/caml_cap/META"
+  "_build/install/default/lib/caml_cap/dune-package"
+  "_build/install/default/lib/caml_cap/opam"
+]
+bin: [
+  "_build/install/default/bin/caml_cap"
+]

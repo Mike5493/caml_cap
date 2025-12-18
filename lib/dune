@@ -1,0 +1,3 @@
+(library
+ (name caml_cap)
+ (libraries core))

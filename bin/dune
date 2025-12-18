@@ -1,0 +1,4 @@
+(executable
+ (public_name caml_cap)
+ (name main)
+ (libraries caml_cap core))
